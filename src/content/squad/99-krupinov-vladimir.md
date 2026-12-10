@@ -2,7 +2,7 @@
 number: 99
 lastName: Крупинов
 firstName: Владимир
-age: 30
+age: 33
 role: Полузащитник
 photo: /team/крупинов.png
 order: 100
